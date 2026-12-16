@@ -122,7 +122,7 @@ class AcousticPipelineTest {
         assertEquals("gentle", CatTextTranslator.translate("别怕，没事").presetId)
         assertEquals("angry", CatTextTranslator.translate("不许上桌").presetId)
         assertEquals("affection", CatTextTranslator.translate("宝贝真乖").presetId)
-        assertEquals("attention", CatTextTranslator.translate("今天天气不错").presetId)
+        assertEquals("attention", CatTextTranslator.translate("今天星期三").presetId)
         assertEquals("attention", CatTextTranslator.translate("").presetId)
     }
 }

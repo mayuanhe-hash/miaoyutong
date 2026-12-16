@@ -45,7 +45,7 @@ object CatTextTranslator {
             id = "play", presetId = "play", moodLabel = "邀玩",
             gloss = "喵！喵！喵～", meaning = "来玩呀！快来追我！",
             tip = "急促短喵像在邀玩，配上逗猫棒更容易让它兴奋起来。",
-            keywords = listOf("玩", "逗猫棒", "球", "追", "抓", "游戏", "跑", "出去", "散步", "嗨")
+            keywords = listOf("玩", "来玩", "陪我玩", "逗猫棒", "球", "追", "抓", "游戏", "跑", "出去", "散步", "嗨")
         ),
         Rule(
             id = "affection", presetId = "affection", moodLabel = "亲昵",
