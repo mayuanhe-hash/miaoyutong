@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream_bg">#FFF6EA</color>
+    <color name="cream_deep">#FBE9D6</color>
+    <color name="card">#FFFFFF</color>
+    <color name="ink">#3B2A20</color>
+    <color name="ink_soft">#8A7263</color>
+    <color name="ink_faint">#B4A091</color>
+    <color name="accent">#EE8440</color>
+    <color name="accent_deep">#C9601F</color>
+    <color name="accent_soft">#FFE3CE</color>
+    <color name="coral">#F26D5B</color>
+    <color name="coral_soft">#FFE5E0</color>
+    <color name="chip_bg">#F6E7D8</color>
+    <color name="stroke">#EFDCC9</color>
+    <color name="white">#FFFFFF</color>
+    <color name="green">#3F7F52</color>
+    <color name="green_soft">#E1F0E3</color>
+    <color name="teal">#267D8A</color>
+    <color name="teal_soft">#DDF1F2</color>
+    <color name="alert">#C0453A</color>
+    <color name="alert_soft">#FBE0DC</color>
+    <color name="warn_soft">#FFF3DE</color>
+    <color name="warn_stroke">#F0D3A2</color>
+</resources>
