@@ -69,7 +69,7 @@ class MainActivity : AppCompatActivity() {
         registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
             isListeningSpeech = false
             if (result.resultCode == Activity.RESULT_OK && result.data != null) {
-                val list = result.data.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)
+                val list = result.data?.getStringArrayListExtra(RecognizerIntent.EXTRA_RESULTS)
                 val text = list?.firstOrNull().orEmpty()
                 if (text.isNotEmpty()) {
                     binding.etText.setText(text)

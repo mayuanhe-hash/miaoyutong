@@ -97,7 +97,8 @@ object AcousticAnalyzer {
 
     private fun percentileOf(values: List<Double>, p: Double): Double {
         if (values.isEmpty()) return 0.0
-        val sorted = values.sortedArray()
+        val sorted = values.toDoubleArray()
+        sorted.sort()
         return percentileSorted(sorted, p)
     }
 
